@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CalaQelater</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="A clean, keyboard-friendly calculator app."/>
+</head>
+<body>
+  <main class="app" role="application" aria-label="CalaQelater calculator">
+    <header class="header">
+      <div class="brand"><span class="dot"></span> CalaQelater</div>
+      <div class="tag">Simple • Fast • Clean</div>
+    </header>
+
+    <section class="display" aria-live="polite">
+      <div class="history" id="history" aria-label="Previous expression"></div>
+      <div class="current" id="current" aria-label="Current input">0</div>
+    </section>
+
+    <section class="keys" aria-label="Calculator keys">
+      <!-- Row 1 -->
+      <button class="key fn" data-key="AC" aria-label="All Clear">AC</button>
+      <button class="key fn" data-key="C" aria-label="Clear entry">C</button>
+      <button class="key fn" data-key="±" aria-label="Toggle sign">±</button>
+      <button class="key op" data-key="÷" aria-label="Divide">÷</button>
+
+      <!-- Row 2 -->
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key op" data-key="×" aria-label="Multiply">×</button>
+
+      <!-- Row 3 -->
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key op" data-key="-" aria-label="Subtract">-</button>
+
+      <!-- Row 4 -->
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key op" data-key="+" aria-label="Add">+</button>
+
+      <!-- Row 5 -->
+      <button class="key wide" data-key="0">0</button>
+      <button class="key" data-key="." aria-label="Decimal">.</button>
+      <button class="key equals" data-key="=" aria-label="Equals">=</button>
+    </section>
+
+    <footer class="footer">
+      <div class="chip">Keyboard: 0-9 • + - * / ( ) . Enter Backspace</div>
+      <a href="#" id="copyExpr">Copy result</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
